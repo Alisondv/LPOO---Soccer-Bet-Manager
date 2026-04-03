@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Gerenciar_Pontos.iml" filepath="$PROJECT_DIR$/Gerenciar_Pontos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Points_Manager.iml" filepath="$PROJECT_DIR$/Points_Manager.iml" />
     </modules>
   </component>
 </project>
